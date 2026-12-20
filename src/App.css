@@ -1,0 +1,382 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  background: #081426;
+  color: #ffffff;
+}
+
+button, a {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+  transition: .3s;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  filter: brightness(1.12);
+}
+
+.header {
+  min-height: 85px;
+  padding: 15px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  background: #081426;
+  border-bottom: 1px solid #c28a3c55;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: white;
+  font-size: 19px;
+  font-weight: 800;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+.logo strong {
+  color: #efa94e;
+}
+
+.logo-icon {
+  width: 39px;
+  height: 39px;
+  border: 2px solid #efa94e;
+  color: #efa94e;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  font-size: 24px;
+}
+
+nav {
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  color: #ddd9d1;
+  text-decoration: none;
+  font-size: 12px;
+  transition: color .2s;
+}
+
+nav a:hover {
+  color: #f4b95e;
+}
+
+.header-button,
+.hero-buttons button,
+.quote-section button,
+.contact button {
+  border: 0;
+  background: linear-gradient(120deg, #e97819, #f6b54f);
+  color: white;
+  font-weight: 800;
+  padding: 14px 23px;
+  border-radius: 7px;
+}
+
+.hero {
+  min-height: 620px;
+  padding: 100px 8%;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(90deg, rgba(5,15,31,.97), rgba(7,20,38,.83), rgba(7,20,38,.35)),
+    url('https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=1800&q=85') center/cover;
+}
+
+.hero-content {
+  max-width: 760px;
+}
+
+.eyebrow {
+  color: #f0b75e;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 6vw, 70px);
+  line-height: 1.12;
+  margin: 23px 0;
+  font-weight: 900;
+}
+
+.hero h1 span,
+.intro h2 span {
+  color: #f0b45b;
+}
+
+.hero-content > p {
+  color: #dddde2;
+  max-width: 580px;
+  font-size: 17px;
+  line-height: 1.9;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 32px;
+}
+
+.secondary-button {
+  display: inline-flex;
+  align-items: center;
+  padding: 14px 22px;
+  border: 1px solid #e5b363;
+  border-radius: 7px;
+  color: #f8d69f;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.hero-note {
+  margin-top: 38px;
+  color: #d4b47e;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.intro {
+  text-align: center;
+  padding: 85px 20px 45px;
+  max-width: 800px;
+  margin: auto;
+}
+
+.intro h2,
+.contact h2 {
+  font-size: clamp(29px, 4vw, 43px);
+  margin: 17px 0;
+}
+
+.intro p,
+.contact p {
+  color: #b9c1cf;
+  line-height: 1.9;
+  font-size: 14px;
+}
+
+.services {
+  padding: 30px 7% 90px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+.service-card {
+  padding: 42px;
+  border: 1px solid #c79b5d77;
+  border-radius: 15px;
+  background: linear-gradient(145deg, #172a44, #101b2e);
+  position: relative;
+  overflow: hidden;
+}
+
+.service-card.couple {
+  background: linear-gradient(145deg, #302337, #152039);
+}
+
+.service-number {
+  color: #e9ad55;
+  font-size: 45px;
+  font-weight: 900;
+}
+
+.service-tag {
+  color: #e9b66b;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.service-card h2 {
+  font-size: 29px;
+  margin: 15px 0;
+}
+
+.service-card p {
+  color: #c4cbd5;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.service-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 27px 0;
+}
+
+.service-card li {
+  color: #f1eee8;
+  padding: 10px 0 10px 28px;
+  position: relative;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.service-card li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: #f1b85f;
+  font-weight: 900;
+}
+
+.service-card button {
+  background: transparent;
+  border: 1px solid #eeb35d;
+  border-radius: 6px;
+  color: #f2c57e;
+  padding: 14px 18px;
+  font-weight: 800;
+  font-size: 11px;
+}
+
+.quote-section {
+  text-align: center;
+  padding: 90px 20px;
+  background: linear-gradient(120deg, #b85d20, #e58b32, #17243b);
+}
+
+.quote-section h2 {
+  max-width: 780px;
+  margin: 20px auto 30px;
+  font-size: clamp(27px, 4vw, 42px);
+  line-height: 1.35;
+}
+
+.quote-section button {
+  background: #101f36;
+  border: 1px solid #f2c47d;
+}
+
+.contact {
+  text-align: center;
+  padding: 90px 20px;
+}
+
+.contact-number {
+  color: #f0b45b;
+  font-size: 26px;
+  font-weight: 800;
+  margin: 25px;
+}
+
+footer {
+  background: #050d19;
+  padding: 35px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  border-top: 1px solid #d6a45555;
+}
+
+footer p,
+footer small {
+  color: #aeb8c7;
+  font-size: 12px;
+}
+
+.whatsapp-float {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  border: none;
+  background: #20bd68;
+  color: white;
+  font-size: 30px;
+  box-shadow: 0 5px 25px #0008;
+  z-index: 10;
+}
+
+@media (max-width: 850px) {
+  .header {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  nav {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .services {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 550px) {
+  .header {
+    padding: 15px;
+  }
+
+  nav a {
+    font-size: 10px;
+  }
+
+  .hero {
+    min-height: 570px;
+    padding: 70px 22px;
+    background-position: 58% center;
+  }
+
+  .hero-content > p {
+    font-size: 14px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .secondary-button {
+    justify-content: center;
+  }
+
+  .services {
+    padding: 20px 15px 60px;
+  }
+
+  .service-card {
+    padding: 27px 22px;
+  }
+
+  footer {
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+  }
+}
