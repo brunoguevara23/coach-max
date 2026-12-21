@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://coach-max-theta.vercel.app/sitemap.xmls
